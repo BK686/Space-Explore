@@ -8,7 +8,7 @@
 
 ## 下载
 
-**[点这里下载 Windows 版（约 1.5 GB）](https://github.com/BK686/Space-Explore/releases/latest/download/default.zip)**
+**[点这里下载 Windows 版（约 1.9 GB）](https://github.com/BK686/Space-Explore/releases/latest/download/default.zip)**
 
 1. 先把整个压缩包解压出来，不要在压缩包里直接双击。
 2. 打开解压出来的“启明站试玩版”文件夹，双击 `SpaceExplore.exe`。第一次启动会多等几秒。
